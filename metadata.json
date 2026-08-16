@@ -1,0 +1,6 @@
+{
+  "name": "KAK Mobile Shop POS & Inventory",
+  "description": "Customized POS and inventory management system for mobile phone retail with gift-cost profit calculations, Flash Express COD cashflow tracking, and inbound logistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
